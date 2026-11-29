@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/routjig09/leetcode/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/routjig09/leetcode/tree/master/0735-asteroid-collision) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/routjig09/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1646-get-maximum-in-generated-array](https://github.com/routjig09/leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [1732-find-the-highest-altitude](https://github.com/routjig09/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2965-find-missing-and-repeated-values](https://github.com/routjig09/leetcode/tree/master/2965-find-missing-and-repeated-values) |
 ## Dynamic Programming
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/routjig09/leetcode/tree/master/0735-asteroid-collision) |
+| [1646-get-maximum-in-generated-array](https://github.com/routjig09/leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [2390-removing-stars-from-a-string](https://github.com/routjig09/leetcode/tree/master/2390-removing-stars-from-a-string) |
 ## Enumeration
 |  |
